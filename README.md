@@ -11,3 +11,10 @@
    - the use of standard such as RDF and SPARQL
 
   The W3C  web ontology language(OWL) already lets us store valuable bits of meaning so that we can get more out of data. 
+### Important Concepts (URL, URI, IRI & Namespace)
+  - URL - Uniform Resource Locator
+  - URN- Uniform Resource name
+  - URI- Universal Resource Identifier
+    Every URL is a URI but not every URI is a URL. URL is a subset of URI. Most URIs are URLs( sometimes the terms are interchanged)
+  - IETF - Internet Engineet Task Force realsed IRIs (International Resource Identifiers)
+  - 
